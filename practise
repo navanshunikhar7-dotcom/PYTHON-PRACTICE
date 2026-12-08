@@ -1,0 +1,641 @@
+# a="virat kohli"
+# print(a[5])
+
+# a= "virat kohli is the goat" #virat kohli is
+# print(a[0:14:1])
+
+# a="the best is in me"
+# print(a[::-1])
+
+# a="its ok to be kind"
+# print(a[11:9:-1]) 
+
+# a="the fav shot i play is pull shot"
+# print(a[21:19:-1])
+
+# a="manish airlines"
+# print(a[0:6:1])
+
+# a="keep it simple"
+# print(a[0:9:2])
+
+# ######### coversion ##########
+
+# age="12"
+# print(type(age)) #------ #string...
+# print(int(age))#------- has converted into an integer...... 
+
+# age=10.32
+# print(type(age))
+# print(int(age)) 
+
+
+# a="my name is amit rajawat"
+# print(a[23:15:-1]) 
+
+
+  
+
+name="navanshu"
+print("hello my name is",name)
+
+age=12
+print("hello my age is",age)
+
+a="virat kohli"
+print(a[5])
+
+a= "virat kohli is the goat" #virat kohli is
+print(a[0:14:1])
+
+a="the best is in me"
+print(a[::-1])
+
+a="its ok to be kind"
+print(a[11:9:-1]) 
+
+a="the fav shot i play is pull shot"
+print(a[21:19:-1])
+
+a="manish airlines"
+print(a[0:6:1])
+
+a="keep it simple"
+print(a[0:9:2])
+
+######### coversion ##########
+
+age="12"
+print(type(age)) #------ #string...
+print(int(age))#------- has converted into an integer...... 
+
+age=12
+print(type(age))
+print(str(age)) 
+
+
+#name=input("what is your name")
+#print(f"my name is {name}") 
+                                                               
+#n=True
+#print(type(n))
+
+#age=12
+#print(type(age))
+#print(str(age))
+
+a="the goal was to become the best"
+print(a[30:26:-1])
+
+a="keep it simple"
+print(a[13:7:-1])
+
+a="nothing is best then cricket"
+print(a[0:7:1])
+
+
+age=12
+print(type(age))
+print(str(age))
+print(type(str(age))) 
+
+age=14   #---------------- integer to string-----------------------
+print(type(age))
+age=str(age)
+print(type(age)) 
+
+
+age= "25"  #------------------ string to intrger------------------------------
+print(int(age))
+
+a=5
+a=str(a)
+print(type(a))
+print(a) 
+
+a=50
+a=str(a)
+print(type(a))
+print(a)  
+
+a="100"
+a=int(a)# -------- string ko integer mai convert krne ke lye int a ko phir se a mai store krna padega ..
+print(type(a))
+print(a)
+
+a="67"
+a=int(a)
+print(type(a))
+print(a)
+
+a=50
+a=str(a)
+print(type(a))
+print(a)  
+
+a=12.6
+a=int(a)# --------- ismai int (a)ko phir se a mai store krna padega taki float value puri tarah integer ho jaye...
+print(a)
+
+a="45.6"
+a=float(a)
+print(a)
+print(type(a))
+
+a=100
+a=float(a)
+print(a) 
+
+a="12"
+b="34"
+
+a=int(a)
+b=int(b) 
+print(a+b)  
+
+a=12
+b=34
+a=str(a)
+b=str(b)
+print(a+b)
+
+#a='45'
+#b="45
+a=float(a)
+b=float(b)
+print(a+b)
+
+"""name=input("enter the name")
+age=int(input("enter the age"))
+print(f"my name is {name} and my age is{age}")  """ #------- case 1 of writing print statement in input question .....
+
+"""name=input("enter the name")
+print(name) """
+
+#age=input("enter the age")
+#print("my age is",age) 
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+print(a+b)"""  
+
+"""name=input("enter the name")
+age=input("enter the age")
+print(f"my name is {name} and my age is {age}") """
+
+"""a=float(input("enter the number"))
+print(type(a))"""
+
+"""name=input("enter the name")
+print(f"hello {name}") """ 
+
+
+### coversion ##########
+"""a=(int(input("enter the number")))
+a=str(a)
+print(a)
+print(type(a))  """
+
+"""a=input("enter the number")
+a=float(a)
+print(a)
+print(type(a))""" 
+
+"""a=float(input("enter the number"))
+a=int(a)
+print(a)
+print(type(a)) """  
+
+"""a=int(input("enter the number"))
+a=float(a)
+print(a)
+print(type(a))"""  
+
+"""name=input("enter the name")
+age=input("enter the age") 
+print("my name is",name, "and my age is",age) """#------------ case 2 of writing print statement in input question... 56
+
+"""name=input("enter the name")
+age=int(input("enter the age"))
+print(f"my name is {name} and my age is {age}") """ 
+
+'''a=(input("enter the number"))
+a=int(a)
+print(a)
+print(type(a))'''          #
+
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+print(a+b) """
+
+'''a=int(input("enter the number"))
+b =int(input("enter the number"))
+print(a-b)''' 
+
+'''a=int(input("enter the number"))
+b=int(input("enter the number"))
+print(a*b)'''
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+c=a/b
+print(c) """
+
+'''p=int(input("enter the number"))            
+q=int(input("enter the number"))
+c= p*q 
+print(f"total cost{c}")'''
+
+
+### assignment operators ..
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+a+=b  # a=a+b 
+print("addition=",a)"""
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number")) 
+a-=b # a=a-b
+print("substracton=",a) """
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+a*=b #a=a*b
+print("multiplicatin=",a)"""
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+a/=b #a=a/b
+print("division=",a)"""
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+a%=b #a=a%b
+print("reminder=",a)""" 
+
+"""nt(input("enter the number"))
+b=int(input("enter the number"))
+a**=b #a=a**b
+print("power=",a) """
+#nt(and 20==20 or 30<10) 
+       #t       t             
+
+"""a=int(input("enter the numbers"))
+b=int(input("enter the numbers")) 
+print(a!=b)"""
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+print(a>=b) """
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+print(a==b) """
+
+"""a=int(input("enter the number"))
+if a>0:
+    print(f"{a} is positive")
+else:
+ print(f"{a} is nehitive")"""""""""
+
+
+
+
+"""a=int(input("enter the number"))
+if a%2==0:
+ print("even number ")
+else:
+ print("odd number")""" 
+
+"""a=int(input("enter the number")) 
+b=int(input("enter the number"))
+if a>b:
+ print(f"{a} is greater then {b}")
+else:
+ print(f"{b} is greater then {a}") """
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number"))
+if a==b:
+    print(f"{a} is equal to{b}")
+else:
+    print(f"{a} is not equal to {b}") """
+
+"""marks=int(input("enter the number"))
+if marks>=40:
+    print("pass")
+else:
+    print("fail")"""
+
+"""a=int(input("enter the number"))    
+if a==0:
+    print("zero")
+else:
+    print("not zero") """   
+
+"""a=int(input("enter the number"))
+b=int(input("enter the number")) 
+c=int(input("enter the number"))
+if a==b and b==c:
+    print("all are equal")
+ 
+elif a==b or b==c or a==c:
+    print(" any two are equal")
+else:
+    print("all are different")"""
+
+
+"""a=input("enter the gender ")           # print(ord(a)), print("A==B")-false bec unicodes are running..
+if a=="m":                                 # print("a=B")- not same
+    print("good morning sir")
+elif a=="F"or a=="f":
+    print("good morning mam")
+
+else:
+    print("good morning ")  """
+
+"""a=int(input("enter the number"))
+if a%2==0:
+    print("even")
+else:
+    print("odd") """   
+
+
+""""year=int(input("enter the number"))
+if year%400==0:# leap year
+    print("leap year")
+elif year %100==0:# century year
+    print("century year")
+elif year%4==0:
+    print("leap year")    
+
+else:
+    ("not a leap year")"""
+
+'''gen=input("enter the gender")
+if gen=="M":
+    print("good morning sir")
+elif gen=="F":
+    print("good morning mam")    
+else:
+    print("other")'''
+
+
+'''age=int(input("enter the age")) 
+if age>=18:
+    print("can vote")
+elif age<=18:
+    print("can not vote") 
+
+else:
+    print("not eligible") '''  
+
+'''a=int(input("enter the number"))
+b=int(input("enter the number"))
+c=int(input("enter the number"))
+if a>b and a>c:
+    print("a is greater")
+elif b>c and c>a:
+    print("b is greater")   
+
+else:
+    print("c is  greatest")  '''
+
+'''marks=int(input("enter the marks"))     
+if marks>=33:
+    print("pass")  
+else:
+    print("fail") '''  
+
+'''a=int(input("enter the number"))  
+if a%5==0 and a%11==0:
+    print("divisible by both")    
+else:
+    print("not divisible") '''    
+
+'''temp=int(input("enter the number"))
+if temp<20:
+    print('cold')
+elif temp<=30:
+    print('normal')    
+else:
+    print("hot") '''   
+ 
+'''a=int(input("enter the number"))
+b=int(input("enter the number"))
+c=int(input("enter the number"))
+if a<b and a<c:
+    print("a is smaller")
+elif b<c and c<a:
+    print("b iS smaller")    
+else:
+    print("c is the smallest")''' 
+
+
+'''amount=int(input("enter the number")) 
+if  amount>=2000:
+    print("free d")  
+elif amount>=1000:
+    print("50 charge")   
+else:
+    print("100 charge")    
+
+print(f"{amount}")'''
+
+'''age=int(input("enter the number"))
+salary=int(input("enter the number"))
+if age>=21 and salary>=2500:
+    print("loan eligible")
+else:
+    print("not eligible") '''   
+
+'''units=int (input("enter units"))
+if units<=100:
+    print("low")
+elif units<=300:
+    print("med")    
+else:
+    print("high usage")'''    
+
+'''a=int(input("enter the number"))
+b=int(input("enter the number"))
+c=int(input("enter the number"))
+if a==b and a==c:
+    print("all are equal")
+
+elif a>b and a>c:
+    print("a is greater")    
+
+elif b>a and b>c:
+    print("b is greater")    
+
+else:
+    print("c is greater")'''    
+
+
+'''marks=int(input("enter the marks"))
+attendence=int(input("enter the attendence"))
+if marks>=40 and attendence>=75:
+    print("pass")
+else:
+    print("fail") '''
+
+'''age=int(input("enter the age"))
+status=input("enter the status")
+if age>=18 and status=="pass" or age>=25:
+    print("eligible")
+else:
+    print("not eligible") '''
+
+
+'''marks=int(input("enter the marks"))
+attendence=int(input("enter the attendence"))
+income=int(input("enter the income"))
+if marks>=80 and attendence>=75 or income<2 and marks>=90:
+    print("eligible for scholorship")
+else:
+    print("not eligible")  '''
+
+'''graudation=input("enter the status")  
+experience=int(input("enter the number"))
+pythonskills=input("enter the skils")
+
+if graudation=="complete"and experience>=2 or pythonskills=="available"and experience>=1:
+    print("selected")
+else:
+    print("not selected")'''
+
+'''units=int(input("enter the units"))
+senior=input("are you senior citizen")
+if units<0:
+    print("invaild")
+elif units<=100:
+    print("bill=",5*units)    
+elif units<=300 and senior=="yes":
+    print("special discount")
+
+elif units>101 or units>300:
+    print("normal")  
+
+else:
+    print("invalid")   '''
+
+
+
+'''amount=int(input("enter the amount"))
+if amount<1000:
+    print("no discount")
+elif amount<=3000:
+    discount=amount*10/100
+else:
+    discount=amount*20/100
+final_bill=amount-discount
+
+print(discount)
+print(final bill)
+
+salary= int(input("enter the salary"))
+experience=int(input("enter the experience"))
+if experience<2:
+    bonus=0
+elif experience<=5:
+    bonus=salary*5/100
+else:
+    salary*10/100
+if bonus>10000:
+    bonus=bonus+1000  
+  
+final_salary=salary+bonus
+print('bonus')
+print(final_salary)
+
+
+age=int(input("enter the age"))
+salary=int(input("enter the salary"))
+creditscore=int(input("enter the score"))
+
+if age<18:
+    print("not eligible")
+elif age>=18 and salary<20000:########################################################### use of and 
+    print("not eligible")
+elif salary<=50000:
+    loan=100000
+else:
+    loan=200000
+if creditscore> 750:
+    loan=loan+200000
+print("loan",loan)  
+
+
+age=int(input("enter the number"))
+if age<18:
+    print("not")
+elif age<=25:
+    print("for normal")    
+
+marks=int(input("enter the marks"))  
+income=int(input("enter the income"))  
+
+if marks<40:
+    scholorship=0
+elif marks<=60:
+    scholorship=2000
+elif marks<80:
+    scholorship=5000
+else:
+    scholorship=10000
+if income<30000:
+    scholorship=scholorship+1000
+print("scholorship")  '''  
+
+
+
+'''n=int(input("enter the number"))
+for i in range(n):
+    print("hello")'''
+
+'''n=int(input("enter the number"))
+for i in range(n,0,-1):
+    print(i)'''
+
+'''n=int(input("enter the number"))    
+for i in range(1,11):
+    print(f"{n}*{i}={n*i}")'''
+
+'''n=int(input("enter the number"))
+fact=1
+for i in range(1,n+1):
+    fact=fact*i
+print(fact)'''
+
+graduation=int(input("enter the graduation"))
+experience=int(input("enter the number"))
+score=int(input("enter the number"))
+if graduation>=60 and experience>=2 and score>=60:
+    print("selected")
+elif experience<2 and score>=80:
+    print("selected")    
+else:
+    print("rejected")    
+
+
+
+rating=int(input("enter the number"))
+experience=int(input("enter the number"))
+attendence=int(input("enter the number"))
+if rating>=70 and experience>=3 and attendence>=80:
+    print("bonus granted")
+elif experience<3 and attendence>=90:
+    print("bonus granted")    
+else:
+    print("bonus rejected")    
+
+percentage=int(input("enter the number"))
+score=int(input("enter the number"))
+certificate=int(input("enter the number"))
+
+if percentage>=60 and score>=80 or certificate=="yes":
+    print("granted")
+else:
+    print('rejected')    
